@@ -195,33 +195,14 @@ button.white:hover {
 #header > a img,
 #header .brand img {
   display: block;
-  width: clamp(108px, 11vw, 142px);
-  max-height: 48px;
-  padding: 5px 7px;
-  border: 1px solid rgba(189, 145, 77, 0.34);
-  border-radius: 9px;
-  background: #526542;
+  width: clamp(165px, 20vw, 230px);
+  max-height: 56px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   object-fit: contain;
-}
-
-.brand-copy {
-  display: flex;
-  flex-direction: column;
-  color: #485b3b;
-  font-family: "Manrope", sans-serif;
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: -0.035em;
-  line-height: 1.15;
-  white-space: nowrap;
-}
-
-.brand-copy strong {
-  color: #9a7137;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  object-position: left center;
 }
 
 #header > div:not(#mobile) {
@@ -2960,20 +2941,12 @@ textarea {
 
   #header > a img,
   #header .brand img {
-    width: clamp(88px, 19vw, 116px);
-    max-height: 45px;
+    width: clamp(150px, 46vw, 180px);
+    max-height: 50px;
   }
 
   #header .brand {
     gap: 7px;
-  }
-
-  .brand-copy {
-    font-size: 11px;
-  }
-
-  .brand-copy strong {
-    font-size: 8px;
   }
 
   #mobile {
