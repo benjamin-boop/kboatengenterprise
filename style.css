@@ -3079,9 +3079,7 @@ textarea {
   .site-announcement-item {
     min-height: 34px;
     font-size: 12px;
-    gap: 4px 8px;
-    white-space: normal;
-    flex-wrap: wrap;
+    gap: 8px;
   }
 
   .site-utility-inner {
@@ -3279,13 +3277,13 @@ textarea {
   }
 
   #product1 .pro-container {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 8px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
     padding-top: 12px;
   }
 
   #product1 .product {
-    padding: 6px;
+    padding: 8px;
     border-radius: 13px;
   }
 
@@ -3294,37 +3292,37 @@ textarea {
   }
 
   #product1 .product .des {
-    min-height: 100px;
-    padding: 8px 2px 5px;
+    min-height: 108px;
+    padding: 9px 3px 6px;
   }
 
   #product1 .product .des span {
-    font-size: 8px;
+    font-size: 9px;
   }
 
   #product1 .product .des h5 {
-    min-height: 42px;
-    margin: 4px 0 5px;
-    font-size: 10px;
+    min-height: 40px;
+    margin: 5px 0 6px;
+    font-size: 12px;
     line-height: 1.35;
   }
 
   #product1 .product .des .star,
   #product1 .product .des .star i {
-    font-size: 8px;
+    font-size: 9px;
   }
 
   #product1 .product .des h4 {
-    margin-top: 6px;
-    font-size: 10px;
+    margin-top: 7px;
+    font-size: 12px;
   }
 
   #product1 .product .cart {
-    right: 5px;
-    bottom: 7px;
-    width: 28px;
-    height: 28px;
-    font-size: 11px;
+    right: 7px;
+    bottom: 8px;
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
   }
 
   #banner {
