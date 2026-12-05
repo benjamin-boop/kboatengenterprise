@@ -16,7 +16,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="home-page">
     <div class="site-announcement-bar" role="region" aria-label="Store announcement">
         <div class="site-announcement-inner">
             <div class="site-announcement-window">
@@ -63,8 +63,8 @@
                 <li><a class="active" href="index.html">Home</a></li>
                 <li><a href="shop.html">Products</a></li>
                 <li><a href="blog.html">Blog</a></li>
-                <li><a href="about.html">Abouts</a></li>
-                <li><a href="contact.html">Contacts</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
                 <li id="lg-bag"><a href="cart.html"><i class="far fa-shopping-bag"></i></a></li>
                 <button type="button" id="close" aria-label="Close navigation"><i class="far fa-times" aria-hidden="true"></i></button>
             </ul>
@@ -76,25 +76,38 @@
         </div>
     </section>
 
-    <br><br><br><br>
-    <div class="video-background">
-        <video autoplay loop muted playsinline webkit-playsinline preload="auto" >
-            <source src="./path/to/your-video.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-
-        </video>
-        <!-- Content to overlay on the video goes here -->
+    <section class="home-hero" aria-labelledby="home-hero-title">
         <div class="content-overlay">
-            <p class="eyebrow">Everyday essentials, thoughtfully chosen</p>
-            <h1>Feel good about the little things.</h1>
+            <p class="eyebrow"><span aria-hidden="true"></span> Everyday essentials, thoughtfully chosen</p>
+            <h1 id="home-hero-title">Feel good about the <em>little things.</em></h1>
             <p>Discover trusted personal and home care essentials, selected for everyday comfort and freshness.</p>
             <div class="hero-actions">
-                <a class="normal" href="shop.html">Shop the collection</a>
+                <a class="normal" href="shop.html">Explore the collection <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                 <a class="normal hero-secondary" href="about.html">Our story</a>
             </div>
+            <div class="hero-trust" aria-label="Shop with confidence">
+                <span><i class="fas fa-check-circle" aria-hidden="true"></i> Carefully selected</span>
+                <span><i class="fas fa-truck" aria-hidden="true"></i> Accra delivery</span>
+            </div>
         </div>
-    </div>
-
+        <div class="hero-scene" aria-hidden="true">
+            <div class="hero-orbit hero-orbit--outer"></div>
+            <div class="hero-orbit hero-orbit--inner"></div>
+            <div class="hero-pedestal"></div>
+            <div class="hero-product hero-product--main">
+                <img src="img/products/f1.jpg" alt="">
+            </div>
+            <div class="hero-product hero-product--side">
+                <img src="img/products/f2.jpeg" alt="">
+            </div>
+            <div class="hero-product hero-product--small">
+                <img src="img/products/n1.5.png" alt="">
+            </div>
+            <div class="hero-floating-note"><span>01</span> A little care, every day</div>
+            <div class="hero-scene-caption">GOOD THINGS, FOR EVERY DAY</div>
+        </div>
+        <a class="hero-scroll" href="#product1"><span>Scroll to discover</span><i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+    </section>
 
     <section id="search">
         <div class="search-bar">

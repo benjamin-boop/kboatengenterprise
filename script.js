@@ -1,9 +1,10 @@
 const bar = document.getElementById("bar");
 const close = document.getElementById("close");
 const nav = document.getElementById("navbar");
-const heroVideo = document.querySelector(".video-background video");
+const heroVideo = document.querySelector(".video-background video, .blog-hero-video");
 
 if (heroVideo) {
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     heroVideo.muted = true;
     heroVideo.loop = true;
     heroVideo.playsInline = true;
@@ -12,18 +13,26 @@ if (heroVideo) {
     heroVideo.setAttribute("webkit-playsinline", "");
 
     const playHeroVideo = () => {
-        if (document.hidden || !heroVideo.paused) return;
+        if (document.hidden || reducedMotion.matches || !heroVideo.paused) return;
         heroVideo.play().catch(error => {
-            console.warn("The homepage background video could not start playback.", error);
+            console.warn("The background video could not start playback.", error);
         });
     };
 
+    if (reducedMotion.matches) heroVideo.pause();
     heroVideo.addEventListener("canplay", playHeroVideo);
     heroVideo.addEventListener("ended", () => {
         heroVideo.currentTime = 0;
         playHeroVideo();
     });
     document.addEventListener("visibilitychange", playHeroVideo);
+    reducedMotion.addEventListener("change", event => {
+        if (event.matches) {
+            heroVideo.pause();
+            return;
+        }
+        playHeroVideo();
+    });
     playHeroVideo();
 }
 

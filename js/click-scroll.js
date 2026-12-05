@@ -4,9 +4,14 @@
 var sectionArray = [1, 2, 3, 4, 5, 6];
 
 $.each(sectionArray, function(index, value){
-          
+     var section = $('#section_' + value);
+     if (!section.length) return;
+
      $(document).scroll(function(){
-         var offsetSection = $('#' + 'section_' + value).offset().top - 90;
+         var sectionOffset = section.offset();
+         if (!sectionOffset) return;
+
+         var offsetSection = sectionOffset.top - 90;
          var docScroll = $(document).scrollTop();
          var docScroll1 = docScroll + 1;
          
@@ -20,8 +25,14 @@ $.each(sectionArray, function(index, value){
          
      });
     
-    $('.click-scroll').eq(index).click(function(e){
-        var offsetClick = $('#' + 'section_' + value).offset().top - 90;
+    var clickLink = $('.click-scroll').eq(index);
+    if (!clickLink.length) return;
+
+    clickLink.click(function(e){
+        var sectionOffset = section.offset();
+        if (!sectionOffset) return;
+
+        var offsetClick = sectionOffset.top - 90;
         e.preventDefault();
         $('html, body').animate({
             'scrollTop':offsetClick
